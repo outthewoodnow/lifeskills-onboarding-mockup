@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="LifeSkills onboarding prototype">
+  <title>LifeSkills | Start</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&family=Oswald:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="ls-start-page">
+    <section class="ls-shell" aria-labelledby="ls-intro-title">
+      <div class="ls-brand-bar">
+        <a class="ls-brand" href="./" aria-label="LifeSkills start page">
+          <span class="ls-brand-badge">LS</span>
+          <span class="ls-brand-text">
+            <strong>LifeSkills</strong>
+            <span>Built for real life</span>
+          </span>
+        </a>
+      </div>
+
+      <div class="ls-progress" data-progress hidden>
+        <div class="ls-progress-meta">
+          <span class="ls-progress-label">Personalized path</span>
+          <span class="ls-progress-count" data-progress-count>Step 1 of 3</span>
+        </div>
+        <div class="ls-progress-track" aria-hidden="true">
+          <span class="ls-progress-fill" data-progress-fill></span>
+        </div>
+      </div>
+
+      <section class="ls-panel is-active" data-screen="intro">
+        <div class="ls-panel-grid">
+          <div class="ls-copy">
+            <p class="ls-eyebrow">A quick place to begin</p>
+            <h1 id="ls-intro-title">Find the right LifeSkills starting point in a minute or two.</h1>
+            <p class="ls-lead">
+              This short guided flow helps us recommend a practical place to start based on what matters
+              most right now and how someone learns best.
+            </p>
+
+            <div class="ls-entry-group" role="group" aria-label="Choose who this path is for">
+              <button class="ls-option-button" type="button" data-entry="learner">
+                <span class="ls-option-title">I'm a Learner</span>
+                <span class="ls-option-copy">I want help finding the best place for me to begin.</span>
+              </button>
+              <button class="ls-option-button" type="button" data-entry="guide">
+                <span class="ls-option-title">I'm a Parent, Teacher, or Mentor</span>
+                <span class="ls-option-copy">I want to find the right starting point for my learner.</span>
+              </button>
+            </div>
+
+            <p class="ls-note">
+              Three short questions. One practical recommendation. No log-in required for this prototype.
+            </p>
+          </div>
+
+          <aside class="ls-visual" aria-label="Founder introduction">
+            <div class="ls-portrait-frame" data-portrait-frame>
+              <img class="ls-portrait-image" data-founder-image alt="Founder portrait for LifeSkills">
+              <div class="ls-portrait-fallback" data-portrait-fallback>
+                <p class="ls-fallback-label">Founder-led guidance</p>
+                <h2>Practical support for real decisions, responsibilities, and next steps.</h2>
+                <p>
+                  This mockup keeps the founder visual optional for now, while preserving the trust-first
+                  structure we want on the final page.
+                </p>
+              </div>
+            </div>
+
+            <div class="ls-trust-card">
+              <p class="ls-card-label">Why this exists</p>
+              <p>
+                LifeSkills is designed to help young people build useful confidence in money,
+                communication, responsibility, and what comes next.
+              </p>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="ls-panel" data-screen="question" hidden>
+        <div class="ls-question-card">
+          <div class="ls-question-topline">
+            <p class="ls-eyebrow">Step-by-step</p>
+            <button class="ls-back" type="button" data-back-button hidden>Back</button>
+          </div>
+
+          <h2 class="ls-question-title" data-question-title></h2>
+          <p class="ls-question-help" data-question-help></p>
+
+          <div class="ls-answer-list" data-answer-list></div>
+        </div>
+      </section>
+
+      <section class="ls-panel" data-screen="loading" hidden>
+        <div class="ls-loading-card" aria-live="polite">
+          <div class="ls-loading-mark" aria-hidden="true"></div>
+          <p class="ls-eyebrow">One moment</p>
+          <h2 data-loading-copy>Building your personalized path...</h2>
+        </div>
+      </section>
+
+      <section class="ls-panel" data-screen="result" hidden>
+        <div class="ls-result-card">
+          <div class="ls-result-header">
+            <p class="ls-eyebrow">Recommended path</p>
+            <h2 data-result-title></h2>
+            <p class="ls-result-intro" data-result-intro></p>
+          </div>
+
+          <div class="ls-result-body">
+            <section class="ls-result-section">
+              <h3 data-recommendation-headline></h3>
+              <p data-recommendation-support></p>
+            </section>
+
+            <section class="ls-result-section">
+              <p class="ls-section-label">Recommended modules</p>
+              <ul class="ls-module-list" data-module-list></ul>
+            </section>
+
+            <section class="ls-result-section">
+              <p class="ls-section-label">Why this path fits</p>
+              <p data-fit-copy></p>
+            </section>
+
+            <section class="ls-result-section">
+              <p class="ls-section-label">Right now</p>
+              <p data-context-note></p>
+            </section>
+
+            <section class="ls-cta-card">
+              <p class="ls-section-label">Best next step</p>
+              <h3 data-cta-title></h3>
+              <p data-cta-copy></p>
+              <a class="ls-primary-link" data-cta-link href="#">Explore</a>
+            </section>
+          </div>
+
+          <div class="ls-result-actions">
+            <button class="ls-secondary-button" type="button" data-restart-button>Start over</button>
+          </div>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
